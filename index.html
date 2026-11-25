@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apple Online Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Apple Online Store</h1>
+        <p>Welcome to Our Apple Store</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#shopping-cart">Cart</a>
+    </nav>
+
+    <h2 id="products">Our Apple Products</h2>
+
+    <div class="products">
+
+        <!-- iPhone -->
+        <div class="product">
+            <img src="images/iphone.png" alt="Apple iPhone">
+
+            <h3>Apple iPhone 18 Pro Max</h3>
+            <p class="product-price" id="price-iphone">Loading price...</p>
+
+            <button onclick="addToCart('Apple iPhone 18 Pro Max')">
+                Add to Cart
+            </button>
+
+            <button onclick="showDetails('Apple iPhone 18 Pro Max')">
+                View Details
+            </button>
+        </div>
+
+        <!-- AirPods -->
+        <div class="product">
+            <img src="images/headphones.png" alt="Apple AirPods">
+
+            <h3>Apple AirPods</h3>
+            <p class="product-price" id="price-airpods">Loading price...</p>
+
+            <button onclick="addToCart('Apple AirPods')">
+                Add to Cart
+            </button>
+
+            <button onclick="showDetails('Apple AirPods')">
+                View Details
+            </button>
+        </div>
+
+        <!-- Apple Watch -->
+        <div class="product">
+            <img src="images/watch.png" alt="Apple Watch">
+
+            <h3>Apple Watch</h3>
+            <p class="product-price" id="price-watch">Loading price...</p>
+
+            <button onclick="addToCart('Apple Watch')">
+                Add to Cart
+            </button>
+
+            <button onclick="showDetails('Apple Watch')">
+                View Details
+            </button>
+        </div>
+
+    </div>
+
+    <div id="details"></div>
+
+    <section id="shopping-cart">
+        <h2>Shopping Cart</h2>
+
+        <div id="cart">
+            Cart is empty
+        </div>
+
+        <h3 id="total">Total Price: ₹0</h3>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
