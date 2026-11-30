@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ConnectHub - Social Media Platform</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>ConnectHub</h1>
+        <input type="text" placeholder="Search people...">
+    </header>
+
+    <main>
+
+        <section class="profile">
+            <h2>Welcome to ConnectHub!</h2>
+            <p>Connect with friends and share your moments.</p>
+
+            <!-- User Profile -->
+            <div class="user-profile">
+                <h3>👤 User Profile</h3>
+
+                <img id="profilePicture"
+                     src="https://i.pravatar.cc/150?img=25"
+                     alt="Profile Picture"
+                     width="100">
+
+                <h3 id="profileUsername">Alex</h3>
+
+                <p id="profileBio">
+                    Welcome to my ConnectHub profile!
+                </p>
+
+                <button onclick="loadUserProfile('Alex')">
+                    View My Profile
+                </button>
+            </div>
+
+            <!-- Follow Profile -->
+            <div class="user-profile">
+                <h3>👤 Alex's Profile</h3>
+                <p>Welcome to my profile!</p>
+
+                <p id="followerCount">Followers: 0</p>
+
+                <button id="followBtn" onclick="toggleFollow()">
+                    Follow
+                </button>
+            </div>
+
+            <!-- Edit Profile -->
+            <div class="edit-profile">
+                <h3>Edit My Profile</h3>
+
+                <input type="text"
+                       id="editBio"
+                       placeholder="Enter your bio">
+
+                <input type="text"
+                       id="editPicture"
+                       placeholder="Enter profile picture URL">
+
+                <button onclick="updateProfile('Alex')">
+                    Save Profile
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Create Post -->
+        <section class="create-post">
+            <h2>Create a Post</h2>
+
+            <textarea id="postInput"
+                      placeholder="What's on your mind?"></textarea>
+
+            <button onclick="addPost()">Share Post</button>
+        </section>
+
+        <!-- Recent Posts -->
+        <section class="posts">
+            <h2>Recent Posts</h2>
+            <div id="postList"></div>
+        </section>
+
+    </main>
+
+    <script src="{% static 'script.js' %}"></script>
+
+</body>
+</html>
